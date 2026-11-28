@@ -13,12 +13,12 @@ Built with **React, TypeScript, FastAPI, Open-Meteo, and Google Gemini**, the ap
 <!-- Add your screenshots to the screenshots/ directory -->
 
 ### Dashboard
-![BreatheWise Dashboard](screenshots/Dashboard.png)
+![BreatheWise Dashboard](Screenshots/Dashboard.png)
 
 
 
 ### Health Insights
-![BreatheWise Health Insights](screenshots/HealthInsights.png)
+![BreatheWise Health Insights](Screenshots/HealthInsights.png)
 
 ---
 
