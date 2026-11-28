@@ -1,0 +1,1 @@
+"""BreatheWise FastAPI backend package."""
